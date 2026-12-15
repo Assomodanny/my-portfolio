@@ -7,8 +7,11 @@ export const PROFILE = {
     'React & TypeScript Developer',
     'Responsive Web Builder',
   ],
-  tagline: `I build responsive, modern, user-friendly websites and web interfaces that help businesses establish a strong online presence.`,
+  headline: `I build modern, responsive, user-friendly web applications.`,
+  tagline: `I help businesses and teams establish a strong online presence with fast, clean websites and web interfaces that look great on every device.`,
   email: 'healerthe27@gmail.com',
   // WhatsApp number in international format, digits only
   whatsapp: '2348155343682',
+  // How the number is shown on the page
+  whatsappDisplay: '+234 815 534 3682',
 }

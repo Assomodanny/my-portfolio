@@ -46,6 +46,46 @@ export default function Contact() {
             <p className="mx-auto max-w-md text-slate-600 dark:text-slate-400">
               Have a website or project in mind? Reach me directly:
             </p>
+            <ul className="mt-8 grid gap-4 text-left sm:grid-cols-2">
+              <li>
+                <a
+                  href={`mailto:${PROFILE.email}`}
+                  className="flex h-full items-center gap-4 rounded-2xl border border-slate-200 p-5 transition-all hover:-translate-y-1 hover:border-accent-500 dark:border-slate-800"
+                >
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent-500/10 text-accent-500">
+                    <Mail size={20} />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-xs font-semibold uppercase tracking-widest text-slate-500">
+                      Email
+                    </span>
+                    <span className="block break-words text-sm font-medium">
+                      {PROFILE.email}
+                    </span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex h-full items-center gap-4 rounded-2xl border border-slate-200 p-5 transition-all hover:-translate-y-1 hover:border-accent-500 dark:border-slate-800"
+                >
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent-500/10 text-accent-500">
+                    <MessageCircle size={20} />
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block text-xs font-semibold uppercase tracking-widest text-slate-500">
+                      WhatsApp
+                    </span>
+                    <span className="block text-sm font-medium">
+                      {PROFILE.whatsappDisplay}
+                    </span>
+                  </span>
+                </a>
+              </li>
+            </ul>
             <div className="mt-6 flex flex-wrap justify-center gap-4">
               <Button href={`mailto:${PROFILE.email}`}>
                 <Mail size={16} />
@@ -56,15 +96,12 @@ export default function Contact() {
                 Chat on WhatsApp
               </Button>
             </div>
-            <p className="mt-4 text-sm text-slate-600 dark:text-slate-400">
-              {PROFILE.email}
-            </p>
           </div>
         </Reveal>
 
         <Reveal delay={0.1}>
           <p className="mb-6 mt-16 text-center text-sm font-semibold uppercase tracking-widest text-slate-500">
-            Or send a message
+            Or send me a message here
           </p>
           <form onSubmit={handleSubmit} className="space-y-5">
             <div>
