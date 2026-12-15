@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion'
-import { User } from 'lucide-react'
 import Button from '../ui/Button'
 import SocialLinks from '../ui/SocialLinks'
 import { PROFILE } from '../../data/profile'
@@ -54,7 +53,15 @@ export default function Hero() {
           <div className="relative">
            
             <div className="relative flex h-56 w-56 items-center justify-center rounded-full bg-gradient-to-br from-accent-500 to-pink-500 sm:h-72 sm:w-72">
-              <User size={96} className="text-white/80" />
+              <div className="rounded-full bg-gradient-to-br from-accent-500 to-pink-500 p-1.5">
+  <img
+    src="/image/hero.jpg"
+    alt="Portrait of Taofeek"
+    width={288}
+    height={288}
+    className="h-56 w-56 rounded-full object-cover object-[50%_58%] sm:h-72 sm:w-72"
+  />
+</div>
             </div>
           </div>
         </motion.div>

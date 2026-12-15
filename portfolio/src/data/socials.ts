@@ -8,7 +8,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
  { label: 'GitHub', href: 'https://github.com/Assomodanny', icon: GithubIcon },
 {
   label: 'LinkedIn',
-  href: 'www.linkedin.com/in/abdus-somod-taofeek-94479144b',
+  href: 'https://www.linkedin.com/in/abdus-somod-taofeek-94479144b',
   icon: LinkedinIcon,
 },
   { label: 'Email', href: `mailto:${PROFILE.email}`, icon: Mail },
