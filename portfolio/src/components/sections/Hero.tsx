@@ -3,6 +3,7 @@ import Button from '../ui/Button'
 import SocialLinks from '../ui/SocialLinks'
 import { PROFILE } from '../../data/profile'
 import TypingText from '../ui/TypingText'
+
 export default function Hero() {
   return (
     <section
@@ -24,15 +25,15 @@ export default function Hero() {
               {PROFILE.firstName} {PROFILE.lastName}
             </span>
           </h1>
-         <h2 className="mt-3 text-xl font-medium text-slate-600 dark:text-slate-300 sm:text-2xl">
-  <TypingText words={PROFILE.roles} />
-</h2>
-          <p className="mt-6 max-w-lg text-slate-600 dark:text-slate-400">
-            I'm a beginner frontend developer who builds responsive,
-            accessible websites with React, TypeScript and Tailwind CSS.
-          </p><p className="mt-6 max-w-lg text-slate-600 dark:text-slate-400">
-  {PROFILE.tagline}
-</p>
+          <h2 className="mt-3 text-xl font-medium text-slate-600 dark:text-slate-300 sm:text-2xl">
+            <TypingText words={PROFILE.roles} />
+          </h2>
+          <p className="mt-6 max-w-lg text-xl font-semibold text-slate-900 dark:text-slate-100">
+            {PROFILE.headline}
+          </p>
+          <p className="mt-3 max-w-lg text-lg text-slate-600 dark:text-slate-400">
+            {PROFILE.tagline}
+          </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <Button href="#projects">View My Projects</Button>
@@ -50,19 +51,14 @@ export default function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="order-1 flex justify-center md:order-2"
         >
-          <div className="relative">
-           
-            <div className="relative flex h-56 w-56 items-center justify-center rounded-full bg-gradient-to-br from-accent-500 to-pink-500 sm:h-72 sm:w-72">
-              <div className="rounded-full bg-gradient-to-br from-accent-500 to-pink-500 p-1.5">
-  <img
-    src="/image/hero.jpg"
-    alt="Portrait of Taofeek"
-    width={288}
-    height={288}
-    className="h-56 w-56 rounded-full object-cover object-[50%_58%] sm:h-72 sm:w-72"
-  />
-</div>
-            </div>
+          <div className="rounded-full bg-gradient-to-br from-accent-500 to-pink-500 p-1.5">
+            <img
+              src="/image/profile.jpg"
+              alt={`Portrait of ${PROFILE.firstName}`}
+              width={288}
+              height={288}
+              className="h-56 w-56 rounded-full object-cover sm:h-72 sm:w-72"
+            />
           </div>
         </motion.div>
       </div>
