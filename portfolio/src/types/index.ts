@@ -22,6 +22,7 @@ export interface Project {
   id: string
   title: string
   description: string
+  problem: string
   image?: string
   technologies: string[]
   demoUrl?: string

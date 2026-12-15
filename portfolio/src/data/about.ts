@@ -1,6 +1,6 @@
 export const ABOUT = {
-  intro: `I'm Taofeek, a frontend developer who builds responsive websites with React, TypeScript and Tailwind CSS.`,
-  journey: `I'm a student at the University of Ilorin, and I'm learning frontend development by building real projects. So far I have worked on this portfolio and web projects like the PTQH Portal, and each one teaches me something new.`,
-  passion: `I enjoy turning an idea into a clean page that works well on any screen, and I like building tools that people can actually use.`,
-  goals: `I'm looking for an internship or junior frontend role where I can learn from a team and grow my skills. I'm also open to small freelance projects while I keep building and improving.`,
+  intro: `I build responsive, modern, user-friendly websites and web interfaces that help businesses establish a strong online presence and deliver better digital experiences.`,
+  build: `Modern business websites, landing pages and web applications, built with React, TypeScript and Tailwind CSS and designed to look sharp and work smoothly on phones, tablets and desktops.`,
+  approach: `I focus on clear layouts, easy navigation and clean, maintainable code, so your website is simple for visitors to use and simple to grow later.`,
+  value: `I turn ideas into working digital experiences. Whether you need a website for your business, a better interface for an existing product, or a web application built, I can help you get online and look professional.`,
 }

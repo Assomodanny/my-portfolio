@@ -5,8 +5,12 @@ import type { SocialLink } from '../types'
 
 // TODO: replace the GitHub and LinkedIn placeholders with your real profile links
 export const SOCIAL_LINKS: SocialLink[] = [
-  { label: 'GitHub', href: 'https://github.com/', icon: GithubIcon },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/', icon: LinkedinIcon },
+ { label: 'GitHub', href: 'https://github.com/Assomodanny', icon: GithubIcon },
+{
+  label: 'LinkedIn',
+  href: 'www.linkedin.com/in/abdus-somod-taofeek-94479144b',
+  icon: LinkedinIcon,
+},
   { label: 'Email', href: `mailto:${PROFILE.email}`, icon: Mail },
   {
     label: 'WhatsApp',

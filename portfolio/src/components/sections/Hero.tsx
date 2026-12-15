@@ -31,7 +31,9 @@ export default function Hero() {
           <p className="mt-6 max-w-lg text-slate-600 dark:text-slate-400">
             I'm a beginner frontend developer who builds responsive,
             accessible websites with React, TypeScript and Tailwind CSS.
-          </p>
+          </p><p className="mt-6 max-w-lg text-slate-600 dark:text-slate-400">
+  {PROFILE.tagline}
+</p>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <Button href="#projects">View My Projects</Button>

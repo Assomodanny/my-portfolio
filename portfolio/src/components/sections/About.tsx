@@ -3,16 +3,16 @@ import SectionHeading from '../ui/SectionHeading'
 import { ABOUT } from '../../data/about'
 
 const BLOCKS = [
-  { title: 'My Journey', text: ABOUT.journey },
-  { title: 'What I Love', text: ABOUT.passion },
-  { title: 'Career Goals', text: ABOUT.goals },
+  { title: 'What I Build', text: ABOUT.build },
+  { title: 'How I Work', text: ABOUT.approach },
+  { title: 'How I Can Help', text: ABOUT.value },
 ]
 
 export default function About() {
   return (
     <section id="about" className="scroll-mt-16 px-6 py-24">
       <div className="mx-auto max-w-6xl">
-        <SectionHeading eyebrow="About Me" title="Get to know me" />
+        <SectionHeading eyebrow="About Me" title="Who I am and how I can help" />
 
         <Reveal>
           <p className="mx-auto mb-12 max-w-2xl text-center text-lg text-slate-600 dark:text-slate-400">
